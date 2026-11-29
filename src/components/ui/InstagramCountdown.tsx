@@ -73,7 +73,7 @@ export function InstagramCountdown({ target }: { target: string }) {
       <div className="flex items-center justify-center gap-3 mb-3">
         <span className="hidden sm:block h-px w-12 bg-gold-400/50" />
         <span className="whitespace-nowrap text-gold-400 text-[10px] sm:text-xs tracking-[0.25em] sm:tracking-[0.3em] uppercase">
-          Jeu concours · Jusqu'au 21 décembre midi
+          Jeu concours · Jusqu&apos;au 21 décembre midi
         </span>
         <span className="hidden sm:block h-px w-12 bg-gold-400/50" />
       </div>
