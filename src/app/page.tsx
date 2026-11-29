@@ -35,7 +35,7 @@ const featuredWatches = [
     model: "Altiplano OR 750/1000",
     reference: "Millésime 60's",
     price: 5390,
-    image: "/piaget.jpeg",
+    image: "/photos/piaget-altiplano-gold.jpg",
     condition: "Excellent",
     year: 1960,
     details: "Or 18k • Garantie 12 mois • Mouvement automatique micro-rotor 12P",
