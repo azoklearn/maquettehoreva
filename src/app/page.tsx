@@ -219,7 +219,7 @@ export default function HomePage() {
             </Link>
           </motion.div>
 
-          <InstagramCountdown target="2026-12-25T12:00:00+01:00" />
+          <InstagramCountdown target="2026-12-21T12:00:00+01:00" />
         </div>
 
         {/* Scroll Indicator */}

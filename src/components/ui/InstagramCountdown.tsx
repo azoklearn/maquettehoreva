@@ -73,13 +73,13 @@ export function InstagramCountdown({ target }: { target: string }) {
       <div className="flex items-center justify-center gap-3 mb-3">
         <span className="hidden sm:block h-px w-12 bg-gold-400/50" />
         <span className="whitespace-nowrap text-gold-400 text-[10px] sm:text-xs tracking-[0.25em] sm:tracking-[0.3em] uppercase">
-          25 décembre · Sur Instagram
+          Jeu concours · Jusqu'au 21 décembre midi
         </span>
         <span className="hidden sm:block h-px w-12 bg-gold-400/50" />
       </div>
 
       <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-semibold text-cream mb-8">
-        {isOver ? "L'annonce est en ligne" : "Une grande annonce se prépare"}
+        {isOver ? "Le jeu concours est terminé" : "Gagnez une Rolex"}
       </h2>
 
       {!isOver && (
@@ -105,7 +105,7 @@ export function InstagramCountdown({ target }: { target: string }) {
           <circle cx="12" cy="12" r="4" />
           <circle cx="17.5" cy="6.5" r="0.75" fill="currentColor" />
         </svg>
-        {isOver ? "Découvrir l'annonce" : "Suivre @horeva.officiel"}
+        {isOver ? "Voir le résultat sur Instagram" : "Participer sur @horeva.officiel"}
       </a>
     </motion.div>
   );

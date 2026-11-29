@@ -617,6 +617,7 @@ const watches = [
     year: 2026,
     category: "Sport",
     details: "Jamais portée • Full set boîte et papiers d'origine • Sous garantie marque • Mouvement automatique",
+    sold: true,
   },
   {
     id: "rolex-datejust-wimbledon-126334",
@@ -715,6 +716,7 @@ const watches = [
     year: 2026,
     category: "Classique",
     details: "Jamais portée • Full set boîte et papiers d'origine • Sous garantie marque • Mouvement quartz",
+    sold: true,
   },
   {
     id: "tissot-sideral-bullhead",
@@ -800,6 +802,7 @@ const watches = [
     year: 2026,
     category: "Sport",
     details: "Jamais portée • Full set boîte et papiers d'origine • Sous garantie marque • Mouvement automatique",
+    sold: true,
   },
   {
     id: "lip-type-14-manufacture-2026",
