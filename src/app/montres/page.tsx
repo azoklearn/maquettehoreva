@@ -1039,7 +1039,7 @@ const watches = [
     image: "/wa-omega-bumper.jpg",
     condition: "Très bon",
     category: "Classique",
-    details: "Boîtier acier • Bracelet acier • Garantie 12 mois • Mouvement automatique bumper",
+    details: "Boîtier acier • Bracelet daim beige • Garantie 12 mois • Mouvement automatique bumper",
   },
   {
     id: "bulova-vintage-automatique-400",
@@ -1050,7 +1050,7 @@ const watches = [
     image: "/wa-bulova-vintage.jpg",
     condition: "Très bon",
     category: "Classique",
-    details: "Boîtier acier • Bracelet acier • Garantie 12 mois • Mouvement automatique",
+    details: "Boîtier acier • Bracelet cuir noir • Garantie 12 mois • Mouvement automatique",
   },
   {
     id: "tudor-geneve-coussin-bicolore",
