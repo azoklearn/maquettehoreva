@@ -144,7 +144,7 @@ export function WatchCard({
                     : featured
                     ? "text-gold-400"
                     : originalPrice
-                    ? "text-red-600"
+                    ? "text-[#2B2B2B]"
                     : "text-navy-900"
                 }`}
               >

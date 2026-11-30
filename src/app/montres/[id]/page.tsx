@@ -3315,7 +3315,7 @@ export default function WatchDetailPage() {
                   </div>
                 )}
                 <div className="flex items-center gap-4">
-                  <span className={`font-display text-display-sm font-semibold ${watch.sold ? "text-charcoal/50 line-through" : "text-red-600"}`}>
+                  <span className={`font-display text-display-sm font-semibold ${watch.sold ? "text-charcoal/50 line-through" : "text-[#2B2B2B]"}`}>
                     {new Intl.NumberFormat("fr-FR", {
                       style: "currency",
                       currency: "EUR",
