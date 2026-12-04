@@ -806,6 +806,7 @@ const watches = [
   },
   {
     id: "lip-type-14-manufacture-2026",
+    sold: true,
     brand: "LIP",
     model: "Type 14 Manufacture",
     reference: "2026",
@@ -1076,6 +1077,7 @@ const watches = [
   },
   {
     id: "tudor-day-date-cadran-lin",
+    sold: true,
     brand: "TUDOR",
     model: "Day-Date",
     reference: "Cadran lin — Lunette cannelée",
