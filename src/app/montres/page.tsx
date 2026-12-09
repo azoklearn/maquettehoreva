@@ -1121,6 +1121,28 @@ const watches = [
     category: "Classique",
     details: "Cadran lin • Index diamants • Lunette cannelée dorée • Bracelet acier bicolore doré • Garantie 12 mois • Mouvement automatique",
   },
+  {
+    id: "hamilton-jazzmaster-auto-chrono-h32586511",
+    brand: "HAMILTON",
+    model: "Jazzmaster Auto Chrono",
+    reference: "H32586511",
+    price: 1400,
+    image: "/wa-hamilton-jazzmaster-chrono.jpg",
+    condition: "Excellent",
+    category: "Classique",
+    details: "Full set boîte et papiers • Encore sous garantie Hamilton • Bracelet cuir marron d'origine • 42 mm • Chronographe automatique H-21",
+  },
+  {
+    id: "universal-geneve-uni-compax-vintage",
+    brand: "UNIVERSAL GENÈVE",
+    model: "Uni-Compax",
+    reference: "Circa 1940-1950",
+    price: 2100,
+    image: "/wa-universal-geneve-uni-compax.jpg",
+    condition: "Très bon",
+    category: "Classique",
+    details: "Chronographe remontage manuel • Aiguilles bleuies • Bracelet cuir d'autruche • Garantie 12 mois",
+  },
 ];
 
 const brands = ["Toutes", "BAUME & MERCIER", "BELL&ROSS", "BOUCHERON", "BREITLING", "BRISTON", "BULOVA", "CARTIER", "CHAUMET", "CHOPARD", "EBERHARD & CO", "ETERNA", "GIRARD-PERREGAUX", "HAMILTON", "HERBELIN", "HEUER", "LIP", "LONGINES", "MIDO", "MOVADO", "OMEGA", "ORIS", "PIAGET", "RADO", "ROLEX", "SEIKO", "TAG HEUER", "TISSOT", "TUDOR", "ULYSSE NARDIN", "UNIVERSAL GENÈVE", "ZÉNITH"];
